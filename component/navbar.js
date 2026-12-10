@@ -243,6 +243,7 @@ export default function Navbar({ h_data }) {
                         </Link>
                       ))}
                     </div>
+                    {h_data.cta && (
                     <div className="flex justify-end pt-4">
                       {' '}
                       <Link href={h_data.cta.linkURL} passHref>
@@ -270,6 +271,7 @@ export default function Navbar({ h_data }) {
                         </a>
                       </Link>
                     </div>
+                    )}
                   </div>
                 </div>
               </li>
